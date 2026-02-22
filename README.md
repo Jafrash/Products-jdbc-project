@@ -73,27 +73,6 @@ CREATE TABLE Product (
 );
 ```
 
-## Setup Instructions
-
-1. **Prerequisites**
-   - Java 21 or higher
-   - PostgreSQL database
-   - Maven
-
-2. **Database Setup**
-   - Create a PostgreSQL database named `demo`
-   - Create the `Product` table using the schema above
-   - Update database credentials in `ProductDaoImpl.java` if needed
-
-3. **Build the Project**
-   ```bash
-   mvn clean install
-   ```
-
-4. **Run the Application**
-   ```bash
-   mvn exec:java -Dexec.mainClass="org.example.ui.UserInterface"
-   ```
 
 ## Usage Example
 
@@ -122,24 +101,3 @@ The Product class contains the following attributes:
 - `rating` (double): Product rating
 - `discountPercentage` (double): Discount percentage
 
-## Development Status
-
-This is a work-in-progress project. Many methods in the `ProductDao` interface are defined but not yet implemented in `ProductDaoImpl`. Future development will include:
-
-- Complete implementation of all DAO methods
-- Error handling and validation
-- Connection pooling
-- Unit tests
-- Configuration externalization
-
-## Security Note
-
-⚠️ **Important**: The database credentials are currently hardcoded in the source code. For production use, consider:
-- Using environment variables
-- Implementing a configuration file
-- Using a connection pool library (e.g., HikariCP)
-- Never committing credentials to version control
-
-## License
-
-This project is for educational purposes.
